@@ -4,11 +4,12 @@ Battleship
 
 <ul>
   <li>Resources<br \>
+    <em>This folder contains any images/sounds/fonts related to the game including sounds, fonts, animations and images.</em>
     <ul>
       <li>animations<br \>
         <ul>
-          <li>splash.txt</li>
-          <li>startup.txt</li>
+          <li>splash.txt - <em>SwinGame splash and explosion animation</em></li>
+          <li>startup.txt - <em>SwinGame splash screen animation</em></li>
         </ul>
       </li>
       <li>bundles<br \>
