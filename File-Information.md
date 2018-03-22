@@ -34,7 +34,7 @@ Battleship
           <li>deploy_button_hl.png - <em>Overlay that is displayed over ship menu on left of deploy screen to show which ship is selected.</em></li>
           <li>deploy_dir_button_horiz.png - <em>deploy buttons with the horizontal button highlighted.</em></li>
           <li>deploy_dir_button_vert.png - <em>deploy buttons with the vertical button highlighted.</em></li>
-          <li>deploy_play_button.png - <em>Play button graphis</em>/li>
+          <li>deploy_play_button.png - <em>Play button graphics</em></li>
           <li>deploy_randomize_button.png - <em>Randomize button graphics</em></li>
           <li>discover.jpg - <em>Game screen (displayed after deployment phase is over</em></li>
           <li>explosion.png - <em>Explosion animation for hit</em></li>
@@ -94,27 +94,27 @@ Battleship
           <li>AttackResult.vb - <em>Gives result after a shot has been made. (hit , miss, shotalready)</em></li>
           <li>BattleShipsGame.vb - <em>Adds two players to the game, confirms all ships are deployed before starting game - allows players to shoot and swaps turns as well as check if players have been destroyed.</em></li>
           <li>Direction.vb - <em>contains enumration of directions in which a ship can be oriented</em></li>
-          <li>ISeaGrid.vb</l i>
-          <li>Player.vb</li>
-          <li>ResultOfAttack.vb</li>
-          <li>SeaGrid.vb</li>
-          <li>SeaGridAdapter.vb</li>
-          <li>Ship.vb</li>
-          <li>ShipName.vb</li>
-          <li>Tile</li>
-          <li>TileView.vb</li>
+          <li>ISeaGrid.vb - <em>Defines read-only interface of grid allowing players to see and attack their opponents grids.</em></li>
+          <li>Player.vb - <em>player has it's own grid and can see enemy grid - it can also check if all ships are deployed and if all ships are destroyed.</em></li>
+          <li>ResultOfAttack.vb - <em>contains enumeration of attack results (hit, miss, already shot, player has killed all enemy ships)</em></li>
+          <li>SeaGrid.vb - <em>Grid upon which ships are deployed, can be viewed through ISeaGrid as read only</em></li>
+          <li>SeaGridAdapter.vb - <em>Allows for change in sea grid view - whenever ship is presented it changes view into a sea tile instead of a ship tile.</em></li>
+          <li>Ship.vb - <em>contains details about itself: name, no. of hits takenm location - is able to add tiles, remove itself, add to hits taken and whether it is destroyed or not. </em></li>
+          <li>ShipName.vb - <em>contains enumeration of all possible ship names</em></li>
+          <li>Tile - <em>Tiles know their location, if they contain a ship and if they have been shot before.</em></li>
+          <li>TileView.vb - <em>contains enumeration of values that are visable for a given tile (sea, miss, ship, hit)</em></li>
         </ul>
       </li>
-      <li>DeploymentController.vb</li>
-      <li>DiscoveryController.vb</li>
-      <li>EndingGameController.vb</li>
-      <li>GameController.vb</li>
-      <li>GameLogic.vb</li>
-      <li>GameResources.vb</li>
-      <li>GameState.vb</li>
-      <li>HighScoreController</li>
-      <li>MenuController.vb</li>
-      <li>UtilityFunctions.vb</li>
+      <li>DeploymentController.vb - <em>Controls players actions during deployment phase</em></li>
+      <li>DiscoveryController.vb - <em>Handles 'battle phase' of the game.</em></li>
+      <li>EndingGameController.vb - <em>Responsible for managing end of game interactions.</em></li>
+      <li>GameController.vb - <em>Responsible for controlling the game, managing user input, displaying current state.</em></li>
+      <li>GameLogic.vb - <em>Contains game loop</em></li>
+      <li>GameResources.vb - <em>Loads resources used by the game.</em></li>
+      <li>GameState.vb - <em>Enumeration representing the state of the game player - controls actions and view displayed to the player.</em></li>
+      <li>HighScoreController - <em>Displays and collects high score data.</em></li>
+      <li>MenuController.vb - <em>Handles drawing and user interactions from menus in game</em></li>
+      <li>UtilityFunctions.vb - <em>Utility methods for drawing and interacting with the mouse</em></li>
     </ul>
   </li>
 </ul>
