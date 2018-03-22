@@ -3,7 +3,7 @@
 Battleship
 
 <ul>
-  <li>**Resources**<br \>
+  <li>Resources<br \>
     <ul>
       <li>animations<br \>
         <ul>
@@ -85,7 +85,7 @@ Battleship
       <li>SwinGame.ico</li>
     </ul>
   </li>
-  <li>**src** <br \>
+  <li>src<br \>
     <ul>
       <li>Model <br \>
         <ul>
