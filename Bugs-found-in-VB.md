@@ -1,5 +1,6 @@
 * AI is set to hard regardless of player preference
 
+Lachlan
 ```
 Select Case _aiSetting
             Case AIOption.Medium
@@ -10,6 +11,7 @@ Select Case _aiSetting
                 _ai = New AIHardPlayer(_theGame)
         End Select
 ```
+Liam
 ```
     Private Sub PerformSetupMenuAction(ByVal button As Integer)
         Select Case button
@@ -26,6 +28,8 @@ Select Case _aiSetting
 ```
 
 * When writing your name into scoreboard - only able to view 2 characters at once [HighScoreController.vb]
+
+Lachlan
 ```
 DrawBackground()
           DrawHighScores()
@@ -74,4 +78,4 @@ ElseIf IsMouseInRectangle(RANDOM_BUTTON_LEFT, TOP_BUTTONS_TOP, RANDOM_BUTTON_WID
 End If
 ```
 
-* When clicking the play button, the program attempts to place a ship below the play button. 
+* When clicking the play button, the program attempts to place a ship below the play button. (Liam)
