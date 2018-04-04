@@ -10,7 +10,20 @@ Select Case _aiSetting
                 _ai = New AIHardPlayer(_theGame)
         End Select
 ```
-
+```
+    Private Sub PerformSetupMenuAction(ByVal button As Integer)
+        Select Case button
+            Case SETUP_MENU_EASY_BUTTON
+                SetDifficulty(AIOption.Hard)
+            Case SETUP_MENU_MEDIUM_BUTTON
+                SetDifficulty(AIOption.Hard)
+            Case SETUP_MENU_HARD_BUTTON
+                SetDifficulty(AIOption.Hard)
+        End Select
+        'Always end state - handles exit button as well
+        EndCurrentState()
+    End Sub
+```
 
 * When writing your name into scoreboard - only able to view 2 characters at once [HighScoreController.vb]
 ```
