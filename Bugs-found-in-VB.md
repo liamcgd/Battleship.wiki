@@ -1,6 +1,6 @@
 * AI is set to hard regardless of player preference
 
-```
+```visual basic
 Select Case _aiSetting
             Case AIOption.Medium
                 _ai = New AIMediumPlayer(_theGame)
