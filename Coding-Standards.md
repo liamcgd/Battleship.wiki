@@ -2,7 +2,7 @@ We would like to maintain similarity in the conventions followed by the existing
 
 **Comment conventions**
 
-* '<summary> ... </summary>' within comments above each method to explain what the method is doing. 
+* `<summary> ... </summary>` within comments above each method to explain what the method is doing. 
 * Further comments may be included above specific lines where the action performed by the line may not be clear.
 
 **Indent style conventions**
