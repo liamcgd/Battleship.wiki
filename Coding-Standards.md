@@ -17,7 +17,8 @@ if ( )
   doSomethingElse();
 }
 ```
-- We chose this method because we believe that it allows for the most readability and clarity and is a method that we are familiar with using.
+- We chose this method because we believe that it allows for the most readability and clarity and is a method that we are familiar with using. Methods we also considered were;
+
 
 **Naming conventions**
 
