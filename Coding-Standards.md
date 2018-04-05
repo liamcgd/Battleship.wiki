@@ -17,8 +17,15 @@ if ( )
   doSomethingElse();
 }
 ```
-- We chose this method because we believe that it allows for the most readability and clarity and is a method that we are familiar with using. Methods we also considered were;
+- We chose this method because we believe that it allows for the most readability and clarity and is a method that we are familiar with using. We also considered the K&R method which looks like;
 
+```
+if ( ) {
+   doSomething();
+}
+```
+
+but we decided against this because of the fact that this method seems less readable to us.
 
 **Naming conventions**
 
