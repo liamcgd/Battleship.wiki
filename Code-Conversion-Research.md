@@ -1,17 +1,17 @@
 Code Translator:
 https://www.carlosag.net/tools/codetranslator/
 
-\+ Can select a file to upload.
-\- The website itself isn’t formatted properly so the footer cuts across the code once it reaches aa specific point.
+\+ Can select a file to upload. \n
+\- The website itself isn’t formatted properly so the footer cuts across the code once it reaches aa specific point. \n
 ![Translator](https://github.com/Dunstatron/Battleship/blob/master/resources/Images/carlosag.png)
 
 
 Telerik Code Converter:
 http://converter.telerik.com/
-
-\+ simple interface
-\+ Doesn’t have a code limit
-\+ Has syntax highlighting
+\n
+\+ simple interface \n
+\+ Doesn’t have a code limit \n
+\+ Has syntax highlighting \n
 \- Doesn’t understand swingame and outputs a bunch of errors rather than converting
 \- The website is only http not https
 ![](https://github.com/Dunstatron/Battleship/blob/master/resources/Images/image2.png)
