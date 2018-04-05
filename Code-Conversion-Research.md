@@ -1,7 +1,7 @@
 Code Translator:
 https://www.carlosag.net/tools/codetranslator/
 
-\+ Can select a file to upload. \n
+\+ Can select a file to upload. <br />
 \- The website itself isn’t formatted properly so the footer cuts across the code once it reaches aa specific point. \n
 ![Translator](https://github.com/Dunstatron/Battleship/blob/master/resources/Images/carlosag.png)
 
