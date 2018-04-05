@@ -9,7 +9,7 @@ https://www.carlosag.net/tools/codetranslator/
 Telerik Code Converter:
 http://converter.telerik.com/
 
-+ simple interface
+/+ simple interface
 + Doesn’t have a code limit
 + Has syntax highlighting
 - Doesn’t understand swingame and outputs a bunch of errors rather than converting
