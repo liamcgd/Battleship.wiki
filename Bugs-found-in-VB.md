@@ -28,7 +28,7 @@ Liam
 ```
 
 * When writing your name into scoreboard - only able to view 2 characters at once [HighScoreController.vb]
-** NO LONGER AN ISSUE IN C#
+** NO LONGER AN ISSUE IN C# **
 
 Lachlan
 ```
