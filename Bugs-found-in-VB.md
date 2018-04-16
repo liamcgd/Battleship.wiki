@@ -1,5 +1,7 @@
 * AI is set to hard regardless of player preference
 
+*Fix: Create AIEasyPlayer class and copy the basic functions over and edit the switch cases*
+
 Lachlan
 ```
 Select Case _aiSetting
@@ -28,6 +30,7 @@ Liam
 ```
 
 * When writing your name into scoreboard - only able to view 2 characters at once [HighScoreController.vb]
+
 **NO LONGER AN ISSUE IN C#**
 
 Lachlan
@@ -39,6 +42,8 @@ DrawBackground()
 ```
 
 * Ships get placed 4 spaces down from the mouse button [DeploymentController.vb]
+
+*Fix: Currently unknown. Maybe remove ``` - FIELD_LEFT```?*
 
 ```
  Private Sub DoDeployClick()
@@ -65,6 +70,8 @@ DrawBackground()
     End Sub
 ```
 * Can't return to vertical ship placement mode after selecting horizontal. [DeploymentController.vb]
+
+*Fix: Change one of the direction subtypes to UpDown*
 
 ```
 
