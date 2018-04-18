@@ -12,7 +12,7 @@ Liam
 Lachlan
 * Ships get placed 4 spaces down from the mouse button [DeploymentController.vb]
 
-**NO LONGER AN ISSUE IN C#*
+**NO LONGER AN ISSUE IN C#**
 
 Liam
 * When clicking the play button, the program attempts to place a ship below the play button. 
