@@ -1,6 +1,5 @@
 **Files currently being unused**
 * resources/bundles/FileDialog.txt
-* resources/bundles/splash.txt
 * resources/images/fdFile.png
 * resources/images/fdFolder.png
 * resources/images/FileDialog_Active.png
@@ -13,5 +12,6 @@
 * resources/images/SwinburneAni.jpg
 * resources/images/SwinGameAni.png
 * resources/sounds/horrordrone.mp3
+* resources/sounds/SwinGameStart.ogg
 * resources/SwinGames.icns
 * resources/SwinGame.ico
